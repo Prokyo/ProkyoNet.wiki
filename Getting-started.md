@@ -1,7 +1,6 @@
 # Creating and starting the server
 
-`
-PacketRegistry.getInstance().register(OurPacket.class, 0x01); // register your packets, but never use negative numbers
+```PacketRegistry.getInstance().register(OurPacket.class, 0x01); // register your packets, but never use negative numbers
 
 ProkyoServer server = new ProkyoServer(); // create new instance
 
@@ -11,11 +10,11 @@ try {
 } catch (InterruptedException ex) {
 	ex.printStackTrace();
 }
-`
+```
 
 # Creating and connecting the client
 
-`
+```
 PacketRegistry.getInstance().register(OurPacket.class, 0x01); // register your packets, but never use negative numbers
 
 ProkyoClient client = new ProkyoClient();
@@ -26,15 +25,15 @@ try {
 } catch (InterruptedException e) {
 	e.printStackTrace();
 }
-`
+```
 
 # Sending packet
 Client:
-`
+```
 client.sendPacket(new YourPacket());
-`
+```
 
 Server:
-`
+```
 server.sendPacket(new YourPacket());
-`
+```
