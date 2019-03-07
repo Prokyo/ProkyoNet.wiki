@@ -1,10 +1,10 @@
 **ProkyoNet**
 
 ProkyoServer
-- [Start server](https://github.com/Prokyo/ProkyoNet/wiki/ProkyoServer)
+- [Create and start server](https://github.com/Prokyo/ProkyoNet/wiki/ProkyoServer)
 
 ProkyoClient
-- [Connect to server](https://github.com/Prokyo/ProkyoNet/wiki/ProkyoClient)
+- [Create client and connect](https://github.com/Prokyo/ProkyoNet/wiki/ProkyoClient)
  
 Packets
 - [Register packets](https://github.com/Prokyo/ProkyoNet/wiki/Register-packets)
