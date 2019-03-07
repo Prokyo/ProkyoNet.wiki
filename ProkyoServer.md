@@ -14,7 +14,7 @@ ProkyoServer server = new ProkyoServer();
 | --- | --- | --- | --- |
 | host | `String` | `127.0.0.1` | Host the server should listen on |
 | port | `int` | `1337` | Port the server |
-| threads | `int` | `1` | How many threads should the server use? |
+| threads | `int` | `1` | Count of threads the server should use |
 
 ```java
 try {
