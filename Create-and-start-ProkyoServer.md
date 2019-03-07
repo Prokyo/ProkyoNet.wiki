@@ -4,7 +4,7 @@
   - port -> example: `1337`
   - thread count -> example: `1`
 
-```
+```java
 ProkyoServer server = new ProkyoServer(); // create new instance
 
 try {
