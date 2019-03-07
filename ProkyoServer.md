@@ -12,9 +12,9 @@ ProkyoServer server = new ProkyoServer();
 
 | Parameter | Type |  Description | Example | 
 | --- | --- | --- | --- |
-| host | `String` |Host the server should listen on | `127.0.0.1` | 
-| port | `int` | Port the server | `1337` | 
-| threads | `int` | Count of threads the server should use | `1` | 
+| host | `String` | Address the server should use | `127.0.0.1` | 
+| port | `int` | Port the server should listen on | `1337` | 
+| threads | `int` | Count of server threads | `1` | 
 
 ```java
 try {
