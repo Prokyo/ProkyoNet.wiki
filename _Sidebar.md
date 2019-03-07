@@ -1,5 +1,3 @@
-**ProkyoNet**
-
 ProkyoServer
 - [Create and start server](https://github.com/Prokyo/ProkyoNet/wiki/ProkyoServer)
 
