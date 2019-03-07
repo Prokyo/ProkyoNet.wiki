@@ -3,7 +3,8 @@
   - host -> example: `"127.0.0.1"`
   - port -> example: `1337`
   - thread count -> example: `1`
-```
+
+```java
 ProkyoClient client = new ProkyoClient();
 
 try {
