@@ -12,9 +12,9 @@ ProkyoClient client = new ProkyoClient();
 
 | Parameter | Type |  Description | Example | 
 | --- | --- | --- | --- |
-| host | `String` | `127.0.0.1` | Host the client should connect to |
-| port | `int` | `1337` | Port of the host the client should target |
-| threads | `int` | `1` | How many threads should the client use? |
+| host | `String` | Host the client should connect to | `127.0.0.1` | 
+| port | `int` | Port of the host the client should target | `1337` | 
+| threads | `int` | How many threads should the client use? | `1` | 
 
 ```java
 try {
