@@ -1,5 +1,8 @@
 - Create new instance of `ProkyoServer`
-- Call `start` method with the parameters `host` (example: "127.0.0.1"), `port` (example: 1337) and `thread count` (example: 1)
+- Call `start` method with the parameters 
+  - host -> example: `"127.0.0.1"`
+  - port -> example: `1337`
+  - thread count -> example: `1`
 
 ```
 ProkyoServer server = new ProkyoServer(); // create new instance
