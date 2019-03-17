@@ -13,4 +13,4 @@ Examples
 
 FAQ
 
-- [Developer FAQ]
+- [Developer FAQ] (https://github.com/Prokyo/ProkyoNet/wiki/Developer-FAQ)
