@@ -12,5 +12,4 @@ Examples
 - [Packet class](https://github.com/Prokyo/ProkyoNet/wiki/Example-packet-class)
 
 FAQ
-
 - [Developer FAQ](https://github.com/Prokyo/ProkyoNet/wiki/Developer-FAQ)
